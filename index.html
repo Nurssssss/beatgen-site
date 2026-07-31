@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BeatGen — AI Music & Beat Generator</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #0b0b12; color: #eaeaf2; line-height: 1.6;
+      min-height: 100vh; display: flex; flex-direction: column;
+    }
+    header {
+      padding: 5rem 1.5rem 3rem; text-align: center;
+      background: radial-gradient(circle at 50% 0%, #241b3a 0%, #0b0b12 70%);
+    }
+    h1 { font-size: 3rem; letter-spacing: -1px; margin-bottom: .5rem; }
+    h1 span { color: #8b5cf6; }
+    .tagline { font-size: 1.2rem; color: #a9a9c0; max-width: 40rem; margin: 0 auto; }
+    main { flex: 1; max-width: 50rem; margin: 0 auto; padding: 3rem 1.5rem; }
+    h2 { font-size: 1.6rem; margin: 2rem 0 .8rem; }
+    .features { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin-top: 1.5rem; }
+    .card { background: #16161f; border: 1px solid #26263a; border-radius: 14px; padding: 1.4rem; }
+    .card h3 { color: #8b5cf6; margin-bottom: .4rem; }
+    footer {
+      border-top: 1px solid #26263a; padding: 2rem 1.5rem; text-align: center;
+      color: #8a8aa0; font-size: .95rem;
+    }
+    footer a { color: #8b5cf6; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Beat<span>Gen</span></h1>
+    <p class="tagline">Генерируем биты, инструменталы, сэмплы и демки с помощью AI —
+      на основе характеристик трека-референса.</p>
+  </header>
+
+  <main>
+    <h2>Что умеет BeatGen</h2>
+    <div class="features">
+      <div class="card"><h3>Биты</h3><p>Инструменталы в нужном жанре, темпе и тональности.</p></div>
+      <div class="card"><h3>Сэмплы</h3><p>Короткие лупы и one-shot звуки для работы в DAW.</p></div>
+      <div class="card"><h3>Демки</h3><p>Быстрые музыкальные наброски идей за секунды.</p></div>
+    </div>
+
+    <h2>Как это работает</h2>
+    <p>Ты выбираешь трек-референс — BeatGen извлекает его музыкальные
+      характеристики (жанр, темп, тональность, настроение) и передаёт их
+      в генеративную AI-модель, которая создаёт новый оригинальный трек.</p>
+  </main>
+
+  <footer>
+    <p>Данные о темпе (BPM) и тональности треков предоставлены сервисом
+      <a href="https://getsongbpm.com" target="_blank" rel="noopener">GetSongBPM.com</a>.</p>
+    <p style="margin-top:.5rem;">&copy; 2026 BeatGen — MVP prototype.</p>
+  </footer>
+</body>
+</html>
